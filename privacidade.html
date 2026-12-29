@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- Remover o noindex quando fotos, contato e textos estiverem finalizados. -->
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#f7f3ec">
+  <title>Política de Privacidade | André Peres Barbieri</title>
+  <meta name="description" content="Como este site trata dados pessoais e cookies.">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/cormorant-garamond-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/dm-sans-latin-opsz-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="styles.css">
+  <script src="config.js" defer></script>
+  <script src="main.js" defer></script>
+</head>
+<body id="topo">
+<header class="topbar">
+  <div class="wrap topbar__inner"><a class="logo" href="./" aria-label="Barbieri Neuropsicólogo — início">
+  <span class="logo__seal" aria-hidden="true"><span class="logo__ring">B</span></span>
+  <span class="logo__name" aria-hidden="true"><b>Barbieri</b><small>NEUROPSICÓLOGO</small></span>
+</a><a class="topbar__link" href="./">Voltar ao site</a></div>
+</header>
+<main class="legal wrap">
+  <h1>Política de Privacidade</h1>
+  <p>Versão preliminar, sujeita a revisão. Atualizada em dezembro de 2026.</p>
+  <h2>Quem é o responsável</h2>
+  <p>André Peres Barbieri, psicólogo, CRP 06/191487, Santo André, SP.</p>
+  <h2>O que este site coleta</h2>
+  <p>O site não tem formulários nem cadastro e, no momento, não usa ferramentas de medição ou de publicidade. A empresa de hospedagem (Vercel) pode registrar dados técnicos de acesso, como endereço IP e tipo de navegador, para funcionamento e segurança.</p>
+  <h2>Cookies e armazenamento local</h2>
+  <p>A sua escolha no aviso de cookies fica guardada apenas no armazenamento temporário do navegador e é apagada ao fechar a aba. Se ferramentas de medição ou publicidade forem adotadas, esta política será atualizada e elas só funcionarão com a sua autorização.</p>
+  <h2>Contato pelo WhatsApp</h2>
+  <p>Ao enviar uma mensagem, a conversa acontece no WhatsApp e segue também a política de privacidade desse serviço. Evite enviar documentos ou detalhes sensíveis no primeiro contato.</p>
+  <h2>Seus direitos</h2>
+  <p>Pela Lei Geral de Proteção de Dados (Lei nº 13.709/2018), você pode pedir acesso, correção ou exclusão dos seus dados pelo mesmo canal de contato.</p>
+</main>
+<footer class="footer">
+  <div class="wrap footer__inner">
+    <div class="footer__top">
+      <a class="logo logo--dark" href="./" aria-label="Barbieri Neuropsicólogo — início">
+  <span class="logo__seal" aria-hidden="true"><span class="logo__ring">B</span></span>
+  <span class="logo__name" aria-hidden="true"><b>Barbieri</b><small>NEUROPSICÓLOGO</small></span>
+</a>
+      <nav class="footer__links" aria-label="Rodapé">
+        <a href="./#atendimento">Atendimento</a>
+        <a href="./#sobre">Sobre</a>
+        <a href="./#duvidas">Dúvidas</a>
+        <a href="privacidade.html">Privacidade</a>
+        <button type="button" data-open-preferences>Cookies</button>
+      </nav>
+    </div>
+    <p class="footer__urgency">Este site não oferece atendimento de urgência. Em situação de crise, ligue <a href="tel:188">188</a> (CVV) ou <a href="tel:192">192</a> (SAMU).</p>
+    <p class="footer__copy">© 2026 André Peres Barbieri · Psicólogo · CRP 06/191487</p>
+  </div>
+</footer>
+
+<section class="cookie-banner" id="cookie-banner" aria-labelledby="cookie-title" hidden>
+  <div class="cookie-banner__text">
+    <h2 id="cookie-title">Uso de cookies</h2>
+    <p>Utilizamos cookies necessários ao funcionamento do site e, com a sua autorização, cookies de medição e de publicidade. Você pode alterar a escolha a qualquer momento.</p>
+    <a href="privacidade.html">Política de Privacidade</a>
+  </div>
+  <div class="cookie-banner__actions">
+    <button type="button" class="btn btn--primary" data-consent="reject">Recusar</button>
+    <button type="button" class="btn btn--primary" data-consent="accept">Aceitar</button>
+    <button type="button" class="text-link" data-open-preferences>Personalizar</button>
+  </div>
+</section>
+
+<dialog class="cookie-dialog" id="cookie-dialog" aria-labelledby="prefs-title">
+  <div class="cookie-dialog__head">
+    <h2 id="prefs-title" tabindex="-1" autofocus>Preferências de cookies</h2>
+    <p>Escolha quais categorias autoriza. Os cookies necessários não podem ser desativados.</p>
+  </div>
+  <div class="categories">
+    <label class="category">
+  <span><b>Necessários</b><span id="necessary-desc">Garantem o funcionamento do site e o registro da sua escolha. Sempre ativos.</span></span>
+  <input type="checkbox" role="switch" class="toggle" id="necessary" aria-label="Necessários" aria-describedby="necessary-desc" checked disabled>
+</label>
+    <label class="category">
+  <span><b>Medição</b><span id="measurement-desc">Permitem contar visitas e contatos iniciados, de forma agregada.</span></span>
+  <input type="checkbox" role="switch" class="toggle" id="measurement" aria-label="Medição" aria-describedby="measurement-desc" >
+</label>
+    <label class="category">
+  <span><b>Publicidade</b><span id="ads-desc">Permitem medir o resultado de anúncios no Google.</span></span>
+  <input type="checkbox" role="switch" class="toggle" id="ads" aria-label="Publicidade" aria-describedby="ads-desc" >
+</label>
+  </div>
+  <div class="cookie-dialog__actions">
+    <button type="button" class="btn btn--secondary" data-consent="reject">Recusar todos</button>
+    <button type="button" class="btn btn--primary" data-consent="save">Salvar escolhas</button>
+  </div>
+  <a class="cookie-dialog__privacy" href="privacidade.html">Política de Privacidade</a>
+</dialog>
+</body>
+</html>
