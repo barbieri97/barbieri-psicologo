@@ -1,9 +1,9 @@
 # Barbieri Psicólogo — landing page
 
-Site estático (HTML, CSS e JavaScript, sem dependências) de avaliação neuropsicológica.
+Site estático (HTML, CSS e JavaScript, sem dependências e sem build), publicado pelo GitHub Pages a partir da raiz da branch `main`.
 
-- Texto da página: edite `build.mjs` e rode `node build.mjs`.
-- WhatsApp: preencha `whatsappNumber` em `config.js`.
+- Textos: edite `index.html` e `privacidade.html`.
+- WhatsApp: `whatsappNumber` em `config.js`.
 - Cookies: a escolha fica só em `sessionStorage`; nenhum rastreador é carregado.
 - Rodar localmente: `npx serve .`
 
@@ -12,4 +12,4 @@ Site estático (HTML, CSS e JavaScript, sem dependências) de avaliação neurop
 - Fotografias (hero e retrato)
 - Endereço e horário
 - Revisão das respostas do FAQ e da política de privacidade
-- Remover `noindex` em `build.mjs` ao finalizar
+- Remover a meta `noindex` das duas páginas ao finalizar
