@@ -10,6 +10,6 @@ Site estático (HTML, CSS e JavaScript, sem dependências) de avaliação neurop
 ## Pendências
 
 - Fotografias (hero e retrato)
-- Número do WhatsApp, endereço e horário
+- Endereço e horário
 - Revisão das respostas do FAQ e da política de privacidade
 - Remover `noindex` em `build.mjs` ao finalizar
